@@ -1,0 +1,19 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+
+namespace AppTask.Models;
+
+public partial class Funcionario
+{
+    [Key]
+    public int Codigo { get; set; }
+
+    public string Nome { get; set; } = null!;
+
+    public string Cargo { get; set; } = null!;
+
+    public int DepartamentoId { get; set; }
+
+    public virtual Departamento Departamento { get; set; } = null!;
+}
